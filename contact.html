@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Modern E-Commerce</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🛍️ ModernStore</a>
+      <div class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="contact-hero">
+    <div class="aurora-bg">
+      <div class="aurora-layer"></div>
+      <div class="aurora-layer"></div>
+      <div class="aurora-layer"></div>
+    </div>
+    <div class="hero-content">
+      <h1 class="hero-title">Get In Touch</h1>
+      <p class="hero-subtitle">We'd love to hear from you. Send us a message!</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <div class="contact-cards">
+          <div class="contact-card" data-animation="float-up">
+            <div class="contact-icon">📍</div>
+            <h3>Address</h3>
+            <p>123 E-Commerce Street<br>Digital City, DC 12345</p>
+          </div>
+          
+          <div class="contact-card" data-animation="float-up">
+            <div class="contact-icon">📞</div>
+            <h3>Phone</h3>
+            <p>+1 (555) 123-4567</p>
+          </div>
+          
+          <div class="contact-card" data-animation="float-up">
+            <div class="contact-icon">✉️</div>
+            <h3>Email</h3>
+            <p>hello@modernstore.com</p>
+          </div>
+          
+          <div class="contact-card" data-animation="float-up">
+            <div class="contact-icon">🕒</div>
+            <h3>Business Hours</h3>
+            <p>Mon - Fri: 9AM - 6PM<br>Weekend: 10AM - 4PM</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-container">
+        <form class="contact-form" id="contactForm">
+          <h2>Send us a Message</h2>
+          
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+            <span class="input-highlight"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+            <span class="input-highlight"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="">Select a subject</option>
+              <option value="general">General Inquiry</option>
+              <option value="support">Customer Support</option>
+              <option value="partnership">Partnership</option>
+              <option value="feedback">Feedback</option>
+            </select>
+            <span class="input-highlight"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="input-highlight"></span>
+          </div>
+          
+          <button type="submit" class="submit-btn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loader"></span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="map-section">
+      <h2>Find Us</h2>
+      <div class="map-placeholder">
+        <div class="map-content">
+          <div class="location-pin">📍</div>
+          <p>Interactive Map Coming Soon</p>
+          <small>123 E-Commerce Street, Digital City, DC 12345</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div class="success-modal" id="successModal">
+    <div class="modal-content">
+      <div class="success-icon">✅</div>
+      <h3>Message Sent Successfully!</h3>
+      <p>Thank you for contacting us. We'll get back to you within 24 hours.</p>
+      <button class="modal-close-btn" onclick="closeSuccessModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="contact.js"></script>
+</body>
+</html>

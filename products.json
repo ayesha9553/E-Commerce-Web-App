@@ -1,0 +1,44 @@
+[
+  { 
+    "id": 1, 
+    "name": "Wireless Headphones", 
+    "price": 79.99, 
+    "image": "headphones.jpg",
+    "description": "Premium quality wireless headphones with noise cancellation"
+  },
+  { 
+    "id": 2, 
+    "name": "Smart Watch", 
+    "price": 199.99, 
+    "image": "smartwatch.jpg",
+    "description": "Feature-rich smartwatch with health monitoring"
+  },
+  { 
+    "id": 3, 
+    "name": "Bluetooth Speaker", 
+    "price": 49.99, 
+    "image": "speaker.jpg",
+    "description": "Portable bluetooth speaker with amazing sound quality"
+  },
+  { 
+    "id": 4, 
+    "name": "Gaming Mouse", 
+    "price": 29.99, 
+    "image": "mouse.jpg",
+    "description": "High-precision gaming mouse with RGB lighting"
+  },
+  { 
+    "id": 5, 
+    "name": "USB-C Cable", 
+    "price": 12.99, 
+    "image": "cable.jpg",
+    "description": "Fast charging USB-C cable with durable braided design"
+  },
+  { 
+    "id": 6, 
+    "name": "Phone Case", 
+    "price": 24.99, 
+    "image": "case.jpg",
+    "description": "Protective phone case with shock absorption technology"
+  }
+]

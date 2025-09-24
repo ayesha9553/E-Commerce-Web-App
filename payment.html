@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Portal - ModernStore</title>
+  <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+  <!-- Cyberpunk Background Effects -->
+  <div class="cyberpunk-background">
+    <canvas id="cyberpunkCanvas"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="lightning-effects"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="payment-nav">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-effect">💳</div>
+        <span class="logo-text">Payment Portal</span>
+      </div>
+      <div class="nav-links">
+        <a href="home.html" class="nav-link">🏠 Home</a>
+        <a href="products.html" class="nav-link">🛍️ Shop</a>
+        <a href="index.html" class="nav-link">📱 Cart</a>
+      </div>
+      <div class="security-indicator">
+        <div class="security-icon">🔒</div>
+        <span>Quantum Encrypted</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Payment Container -->
+  <main class="payment-main">
+    <div class="payment-container">
+      <!-- Payment Header -->
+      <div class="payment-header">
+        <div class="header-glow"></div>
+        <h1 class="payment-title">
+          <span class="title-part">Secure</span>
+          <span class="title-part main">PAYMENT</span>
+          <span class="title-part">Gateway</span>
+        </h1>
+        <p class="payment-subtitle">Complete your transaction with quantum-level security</p>
+        
+        <!-- Security Features -->
+        <div class="security-badges">
+          <div class="security-badge">
+            <div class="badge-icon">🛡️</div>
+            <span>256-bit Encryption</span>
+          </div>
+          <div class="security-badge">
+            <div class="badge-icon">⚡</div>
+            <span>Instant Processing</span>
+          </div>
+          <div class="security-badge">
+            <div class="badge-icon">🌐</div>
+            <span>Global Accepted</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Payment Form Container -->
+      <div class="payment-form-container">
+        <!-- Order Summary -->
+        <div class="order-summary">
+          <div class="summary-header">
+            <h3>Order Summary</h3>
+            <div class="pulse-effect"></div>
+          </div>
+          
+          <div class="order-items">
+            <div class="order-item">
+              <div class="item-image">📱</div>
+              <div class="item-details">
+                <h4>Quantum Smartphone</h4>
+                <p>Holographic Display, AI Assistant</p>
+              </div>
+              <div class="item-price">$999.99</div>
+            </div>
+            
+            <div class="order-item">
+              <div class="item-image">💻</div>
+              <div class="item-details">
+                <h4>Neural Laptop</h4>
+                <p>Quantum Processor, Mind Interface</p>
+              </div>
+              <div class="item-price">$1,999.99</div>
+            </div>
+            
+            <div class="order-item">
+              <div class="item-image">⌚</div>
+              <div class="item-details">
+                <h4>Time Manipulation Watch</h4>
+                <p>Chronon Field Generator</p>
+              </div>
+              <div class="item-price">$599.99</div>
+            </div>
+          </div>
+          
+          <div class="order-totals">
+            <div class="total-row">
+              <span>Subtotal:</span>
+              <span>$3,599.97</span>
+            </div>
+            <div class="total-row">
+              <span>Quantum Tax:</span>
+              <span>$359.99</span>
+            </div>
+            <div class="total-row">
+              <span>Dimensional Shipping:</span>
+              <span>$0.00</span>
+            </div>
+            <div class="total-row final-total">
+              <span>Total:</span>
+              <span class="total-amount">$3,959.96</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment Methods -->
+        <div class="payment-methods">
+          <div class="methods-header">
+            <h3>Choose Payment Method</h3>
+            <div class="header-line"></div>
+          </div>
+          
+          <div class="payment-options">
+            <div class="payment-option active" data-method="quantum-card">
+              <div class="option-icon">💳</div>
+              <div class="option-content">
+                <h4>Quantum Credit Card</h4>
+                <p>Encrypted across multiple dimensions</p>
+              </div>
+              <div class="option-selector">
+                <div class="selector-dot"></div>
+              </div>
+            </div>
+            
+            <div class="payment-option" data-method="crypto">
+              <div class="option-icon">₿</div>
+              <div class="option-content">
+                <h4>Cryptocurrency</h4>
+                <p>Bitcoin, Ethereum, Quantum Coin</p>
+              </div>
+              <div class="option-selector">
+                <div class="selector-dot"></div>
+              </div>
+            </div>
+            
+            <div class="payment-option" data-method="neural">
+              <div class="option-icon">🧠</div>
+              <div class="option-content">
+                <h4>Neural Payment</h4>
+                <p>Direct mind-to-blockchain transfer</p>
+              </div>
+              <div class="option-selector">
+                <div class="selector-dot"></div>
+              </div>
+            </div>
+            
+            <div class="payment-option" data-method="time">
+              <div class="option-icon">⏰</div>
+              <div class="option-content">
+                <h4>Temporal Credit</h4>
+                <p>Pay with future earnings</p>
+              </div>
+              <div class="option-selector">
+                <div class="selector-dot"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment Form -->
+        <div class="payment-form">
+          <div class="form-section" id="quantumCardForm">
+            <h4>Quantum Card Information</h4>
+            
+            <div class="card-preview">
+              <div class="card-chip">🔷</div>
+              <div class="card-number-display">**** **** **** ****</div>
+              <div class="card-holder-display">QUANTUM HOLDER</div>
+              <div class="card-expiry-display">**/**</div>
+              <div class="card-hologram"></div>
+            </div>
+            
+            <div class="form-group">
+              <label for="cardNumber">Card Number</label>
+              <div class="input-container">
+                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                <div class="input-glow"></div>
+                <div class="card-type-indicator"></div>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cardExpiry">Expiry Date</label>
+                <div class="input-container">
+                  <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5">
+                  <div class="input-glow"></div>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="cardCVV">CVV</label>
+                <div class="input-container">
+                  <input type="text" id="cardCVV" placeholder="123" maxlength="4">
+                  <div class="input-glow"></div>
+                  <div class="cvv-tooltip">
+                    <div class="tooltip-icon">?</div>
+                    <div class="tooltip-content">3-4 digit security code on the back of your card</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="cardHolder">Cardholder Name</label>
+              <div class="input-container">
+                <input type="text" id="cardHolder" placeholder="John Quantum">
+                <div class="input-glow"></div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Billing Address -->
+          <div class="form-section">
+            <h4>Billing Address</h4>
+            
+            <div class="form-group">
+              <label for="billingAddress">Street Address</label>
+              <div class="input-container">
+                <input type="text" id="billingAddress" placeholder="123 Quantum Street">
+                <div class="input-glow"></div>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="billingCity">City</label>
+                <div class="input-container">
+                  <input type="text" id="billingCity" placeholder="Neo Tokyo">
+                  <div class="input-glow"></div>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="billingZip">ZIP Code</label>
+                <div class="input-container">
+                  <input type="text" id="billingZip" placeholder="12345">
+                  <div class="input-glow"></div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="billingCountry">Country</label>
+              <div class="input-container">
+                <select id="billingCountry">
+                  <option value="">Select Country</option>
+                  <option value="us">United States</option>
+                  <option value="uk">United Kingdom</option>
+                  <option value="ca">Canada</option>
+                  <option value="au">Australia</option>
+                  <option value="jp">Japan</option>
+                  <option value="mars">Mars Colony</option>
+                  <option value="moon">Luna Base</option>
+                </select>
+                <div class="input-glow"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment Actions -->
+        <div class="payment-actions">
+          <div class="security-notice">
+            <div class="notice-icon">🔐</div>
+            <p>Your payment information is encrypted and secured using quantum cryptography. We never store your financial data.</p>
+          </div>
+          
+          <div class="action-buttons">
+            <button type="button" class="btn-secondary" onclick="history.back()">
+              <span>← Back to Cart</span>
+              <div class="btn-effect"></div>
+            </button>
+            
+            <button type="submit" class="btn-primary payment-submit" id="paymentSubmit">
+              <span class="btn-text">Complete Payment</span>
+              <div class="btn-amount">$3,959.96</div>
+              <div class="btn-lightning"></div>
+              <div class="btn-particles"></div>
+            </button>
+          </div>
+          
+          <div class="payment-guarantee">
+            <div class="guarantee-items">
+              <div class="guarantee-item">
+                <div class="guarantee-icon">🔄</div>
+                <span>30-Day Return Policy</span>
+              </div>
+              <div class="guarantee-item">
+                <div class="guarantee-icon">🛡️</div>
+                <span>Purchase Protection</span>
+              </div>
+              <div class="guarantee-item">
+                <div class="guarantee-icon">⚡</div>
+                <span>Instant Refunds</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Processing Overlay -->
+    <div class="processing-overlay" id="processingOverlay">
+      <div class="processing-content">
+        <div class="quantum-loader">
+          <div class="loader-core"></div>
+          <div class="loader-rings">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+          </div>
+        </div>
+        <h3 class="processing-title">Processing Payment</h3>
+        <p class="processing-subtitle">Securing transaction across quantum dimensions...</p>
+        <div class="processing-steps">
+          <div class="step active">
+            <div class="step-icon">🔐</div>
+            <span>Encrypting Data</span>
+          </div>
+          <div class="step">
+            <div class="step-icon">🌐</div>
+            <span>Connecting to Bank</span>
+          </div>
+          <div class="step">
+            <div class="step-icon">✅</div>
+            <span>Confirming Transaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal">
+      <div class="modal-content">
+        <div class="success-animation">
+          <div class="success-checkmark">
+            <div class="check-icon">✓</div>
+          </div>
+          <div class="success-particles"></div>
+        </div>
+        <h2>Payment Successful!</h2>
+        <p>Your order has been confirmed and is being processed in our quantum fulfillment center.</p>
+        <div class="order-details">
+          <div class="detail-item">
+            <span>Order ID:</span>
+            <span class="order-id">QTM-2024-001337</span>
+          </div>
+          <div class="detail-item">
+            <span>Estimated Delivery:</span>
+            <span>Tomorrow (Quantum Speed)</span>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button class="btn-primary" onclick="location.href='home.html'">Continue Shopping</button>
+          <button class="btn-secondary" onclick="location.href='#'">Track Order</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Floating Elements -->
+  <div class="floating-elements">
+    <div class="floating-particle"></div>
+    <div class="floating-particle"></div>
+    <div class="floating-particle"></div>
+    <div class="floating-particle"></div>
+    <div class="floating-particle"></div>
+  </div>
+
+  <script src="payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ModernStore - Future of Shopping</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div class="matrix-background">
+    <canvas id="matrixCanvas"></canvas>
+  </div>
+
+  <nav class="futuristic-nav">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-hologram">🛍️</div>
+        <span class="logo-text">ModernStore</span>
+      </div>
+      <div class="nav-menu">
+        <a href="home.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="payment.html" class="nav-link">Payment</a>
+      </div>
+      <div class="nav-user">
+        <div class="user-avatar">👤</div>
+        <span class="user-name">Welcome, User</span>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-hologram">
+        <div class="hologram-layers">
+          <div class="holo-layer"></div>
+          <div class="holo-layer"></div>
+          <div class="holo-layer"></div>
+        </div>
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="title-line">Welcome to the</span>
+          <span class="title-line main-title">FUTURE</span>
+          <span class="title-line">of Shopping</span>
+        </h1>
+        <p class="hero-description">Experience next-generation e-commerce with quantum-powered recommendations</p>
+        <div class="hero-buttons">
+          <button class="btn-primary quantum-btn" onclick="location.href='products.html'">
+            <span class="btn-text">Explore Products</span>
+            <div class="quantum-particles"></div>
+          </button>
+          <button class="btn-secondary holographic-btn">
+            <span class="btn-text">Watch Demo</span>
+            <div class="holographic-effect"></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="section-title">
+        <h2>Revolutionary Features</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-feature="ai">
+          <div class="feature-icon">🧠</div>
+          <h3>AI-Powered</h3>
+          <p>Advanced machine learning algorithms for personalized shopping</p>
+          <div class="feature-glow"></div>
+        </div>
+        <div class="feature-card" data-feature="quantum">
+          <div class="feature-icon">⚛️</div>
+          <h3>Quantum Speed</h3>
+          <p>Lightning-fast processing with quantum computing technology</p>
+          <div class="feature-glow"></div>
+        </div>
+        <div class="feature-card" data-feature="ar">
+          <div class="feature-icon">🥽</div>
+          <h3>AR Experience</h3>
+          <p>Try products in augmented reality before you buy</p>
+          <div class="feature-glow"></div>
+        </div>
+        <div class="feature-card" data-feature="blockchain">
+          <div class="feature-icon">🔗</div>
+          <h3>Blockchain Secure</h3>
+          <p>Military-grade security with blockchain technology</p>
+          <div class="feature-glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Preview -->
+    <section class="products-preview">
+      <div class="section-title">
+        <h2>Featured Products</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="products-carousel">
+        <div class="carousel-track" id="productsCarousel">
+          <!-- Products will be loaded dynamically -->
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn prev" id="prevBtn">◀</button>
+          <button class="carousel-btn next" id="nextBtn">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-target="1000000">0</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="50000">0</div>
+          <div class="stat-label">Products Sold</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="100">0</div>
+          <div class="stat-label">Countries Served</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="99">0</div>
+          <div class="stat-label">Satisfaction Rate</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+      <div class="newsletter-container">
+        <div class="newsletter-hologram">
+          <div class="holo-text">📡</div>
+        </div>
+        <h2>Stay Connected to the Future</h2>
+        <p>Get the latest updates on quantum products and futuristic deals</p>
+        <form class="newsletter-form">
+          <div class="input-group">
+            <input type="email" placeholder="Enter your quantum email" required>
+            <button type="submit" class="subscribe-btn">
+              <span>Subscribe</span>
+              <div class="btn-laser"></div>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Action Button -->
+  <div class="floating-actions">
+    <button class="fab-main" id="fabMain">
+      <div class="fab-icon">✨</div>
+    </button>
+    <div class="fab-menu" id="fabMenu">
+      <button class="fab-item" data-action="cart">🛒</button>
+      <button class="fab-item" data-action="wishlist">❤️</button>
+      <button class="fab-item" data-action="support">💬</button>
+      <button class="fab-item" data-action="settings">⚙️</button>
+    </div>
+  </div>
+
+  <!-- Quantum Particles -->
+  <div class="quantum-field" id="quantumField"></div>
+
+  <script src="home.js"></script>
+</body>
+</html>
